@@ -1,0 +1,41 @@
+{
+  "name": "sol-striker",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3002",
+    "build": "next build",
+    "start": "next start -p 3002",
+    "lint": "next lint",
+    "test": "jest",
+    "devnet:create-tournament": "node scripts/create-devnet-tournament.js",
+    "devnet:smoke": "node scripts/devnet-smoke.js",
+    "devnet:smoke:full-cap": "SMOKE_FULL_CAP=1 node scripts/devnet-cap-test.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "@supabase/supabase-js": "^2.107.0",
+    "bs58": "^6.0.0",
+    "framer-motion": "^12.23.26",
+    "jose": "^5",
+    "next": "14.2.5",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "swr": "2.2.5",
+    "tweetnacl": "^1.0.3"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "20.5.4",
+    "@types/react": "18.2.21",
+    "@types/react-dom": "18.2.7",
+    "autoprefixer": "10.4.15",
+    "eslint": "8.47.0",
+    "eslint-config-next": "14.2.5",
+    "jest": "^29.7.0",
+    "postcss": "8.4.28",
+    "sass": "1.75.0",
+    "tailwindcss": "3.3.3",
+    "ts-jest": "^29.4.11",
+    "typescript": "5.1.6"
+  }
+}

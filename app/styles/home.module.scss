@@ -1,0 +1,76 @@
+.home {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  min-height: 906px;
+}
+
+.girdBg {
+  width: 2140px;
+  height: 489px;
+  position: absolute;
+  bottom: -10vw;
+  left: 50%;
+  transform: translateX(-50%);
+  background-image: url('/images/home/gird-bg.png');
+  background-size: 100% 100%;
+  background-position: center;
+}
+
+.starBg {
+  width: 1796px;
+  height: 1010px;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background-image: url('/images/home/star-bg.png');
+  background-size: 1796px 1010px;
+  background-position: center;
+}
+
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 2;
+  padding-block: 64px;
+}
+
+.banner {
+  flex-shrink: 0;
+  width: 1105px;
+  height: 778px;
+  background-image: url('/images/home/banner.png');
+  background-size: 100% 765px;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media screen and (min-width: 2000px) {
+  .girdBg {
+    width: 120%;
+    height: calc(100vw * 1.2 * 0.2285);
+  }
+}
+@media screen and (min-width: 1920px) {
+  .starBg {
+    width: 120%;
+    background-repeat: repeat-x;
+  }
+}
+
+@media screen and (max-height: 1024px) {
+  .girdBg {
+    bottom: unset;
+    top: 500px;
+  }
+}

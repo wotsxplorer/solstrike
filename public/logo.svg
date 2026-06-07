@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Sol Striker badge">
+  <rect width="512" height="512" rx="112" fill="#080A07"/>
+  <circle cx="256" cy="256" r="214" fill="#07150F" stroke="#F5B431" stroke-width="28"/>
+  <circle cx="256" cy="256" r="112" fill="none" stroke="#EEE8D8" stroke-width="14" opacity=".9"/>
+  <path d="M256 74v364" stroke="#EEE8D8" stroke-width="14" opacity=".9"/>
+  <path d="M132 256c34-54 74-82 124-84M380 256c-34-54-74-82-124-84M132 256c34 54 74 82 124 84M380 256c-34 54-74 82-124 84" fill="none" stroke="#EEE8D8" stroke-width="12" opacity=".75"/>
+  <path d="M176 342l74-92-30-20 116-72-56 92 38 18-142 74z" fill="#FFE57A" stroke="#F5B431" stroke-width="10" stroke-linejoin="round"/>
+</svg>

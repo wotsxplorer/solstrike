@@ -1,0 +1,77 @@
+
+/*
+* https://remixicon.com
+* https://github.com/Remix-Design/RemixIcon
+* Copyright RemixIcon.com
+* Released under the Apache License Version 2.0
+*/
+
+@font-face {
+    font-family: "remixicon";
+    src: url('remixicon.eot?t=1731401549834'); /* IE9*/
+    src: url('remixicon.eot?t=1731401549834#iefix') format('embedded-opentype'), /* IE6-IE8 */
+    url("remixicon.woff2?t=1731401549834") format("woff2"),
+    url("remixicon.woff?t=1731401549834") format("woff"),
+    url('remixicon.ttf?t=1731401549834') format('truetype'), /* chrome, firefox, opera, Safari, Android, iOS 4.2+*/
+    url('remixicon.svg?t=1731401549834#remixicon') format('svg'); /* iOS 4.1- */
+    font-display: swap;
+}
+
+[class^="ri-"], [class*="ri-"] {
+    font-family: 'remixicon' !important;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.ri-lg { font-size: 1.3333em; line-height: 0.75em; vertical-align: -.0667em; }
+.ri-xl { font-size: 1.5em; line-height: 0.6666em; vertical-align: -.075em; }
+.ri-xxs { font-size: .5em; }
+.ri-xs { font-size: .75em; }
+.ri-sm { font-size: .875em }
+.ri-1x { font-size: 1em; }
+.ri-2x { font-size: 2em; }
+.ri-3x { font-size: 3em; }
+.ri-4x { font-size: 4em; }
+.ri-5x { font-size: 5em; }
+.ri-6x { font-size: 6em; }
+.ri-7x { font-size: 7em; }
+.ri-8x { font-size: 8em; }
+.ri-9x { font-size: 9em; }
+.ri-10x { font-size: 10em; }
+.ri-fw { text-align: center; width: 1.25em; }
+
+.ri-close-line:before { content: "\eb99"; }
+.ri-arrow-right-s-line:before { content: "\ea6e"; }
+.ri-search-line:before { content: "\f0d1"; }
+.ri-arrow-left-line:before { content: "\ea60"; }
+.ri-twitter-x-line:before { content: "\f3e7"; }
+.ri-telegram-2-fill:before { content: "\f547"; }
+.ri-discord-fill:before { content: "\ec37"; }
+.ri-link-unlink:before { content: "\eeb1"; }
+.ri-add-line:before { content: "\ea13"; }
+.ri-reset-left-line:before { content: "\f542"; }
+.ri-arrow-down-s-line:before { content: "\ea4e"; }
+.ri-checkbox-circle-line:before { content: "\eb81"; }
+.ri-logout-box-r-line:before { content: "\eeda"; }
+.ri-more-2-line:before { content: "\ef77"; }
+.ri-star-fill:before { content: "\f186"; }
+.ri-wallet-fill:before { content: "\f2ad"; }
+.ri-notification-3-line:before { content: "\ef94"; }
+.ri-user-6-line:before { content: "\f25c"; }
+.ri-arrow-right-up-line:before { content: "\ea70"; }
+.ri-file-copy-line:before { content: "\ecd5"; }
+.ri-information-line:before { content: "\ee59"; }
+.ri-close-circle-line:before { content: "\eb97"; }
+.ri-flight-takeoff-line:before { content: "\ed43"; }
+.ri-arrow-left-right-line:before { content: "\ea62"; }
+.ri-pencil-line:before { content: "\efe0"; }
+.ri-arrow-left-s-line:before { content: "\ea64"; }
+.ri-shield-check-line:before { content: "\f100"; }
+.ri-close-circle-fill:before { content: "\eb96"; }
+.ri-hourglass-line:before { content: "\f339"; }
+.ri-share-forward-line:before { content: "\f0fd"; }
+.ri-download-line:before { content: "\ec5a"; }
+.ri-settings-3-line:before { content: "\f0e6"; }
+.ri-arrow-up-s-fill:before { content: "\ea77"; }
+.ri-arrow-down-s-fill:before { content: "\ea4d"; }

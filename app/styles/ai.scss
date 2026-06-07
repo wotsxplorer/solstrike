@@ -1,0 +1,33 @@
+.ai-chat {
+  .cs-main-container {
+    padding: 12px 6px;
+    border: none !important;
+    min-width: 360px;
+    width: 100%;
+
+    .cs-message-input__content-editor-wrapper {
+      background-color: #f7f7f7;
+      color: #101c28;
+
+      .cs-message-input__content-editor {
+        background-color: #f7f7f7;
+        color: #101c28;
+      }
+    }
+
+    .cs-message__content {
+      background-color: #f7f7f7;
+      color: #101c28;
+    }
+
+    .cs-message--outgoing .cs-message__content {
+      background-color: #e0e5f2;
+      color: #101c28;
+    }
+
+    .cs-button--attachment,
+    .cs-button--send {
+      color: #101c28;
+    }
+  }
+}

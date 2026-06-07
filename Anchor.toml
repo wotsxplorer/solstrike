@@ -1,0 +1,22 @@
+[toolchain]
+package_manager = "npm"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+sol_striker = "BxT3QqC5KFRPCYdb82j7fKF26SMhYKmviK2tBw2aaDET"
+
+[programs.devnet]
+sol_striker = "BxT3QqC5KFRPCYdb82j7fKF26SMhYKmviK2tBw2aaDET"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "devnet"
+wallet = "/opt/data/.sol-striker-keys/devnet-payer.json"
+
+[scripts]
+test = "npm test"

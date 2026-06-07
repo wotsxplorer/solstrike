@@ -1,0 +1,265 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@400;500;600;700&display=swap');
+
+@font-face {
+  font-family: 'Black Range';
+  src: url("./assets/fonts/BlackRange/BlackRange.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url("./assets/fonts/Montserrat/static/Montserrat-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url("./assets/fonts/Montserrat/static/Montserrat-Medium.ttf") format("truetype");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url("./assets/fonts/Montserrat/static/Montserrat-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url("./assets/fonts/Montserrat/static/Montserrat-Bold.ttf") format("truetype");
+  font-weight: 700;
+}
+
+@import "./styles/dynamic.scss", "./styles/toast.scss";
+
+// @import "./styles/dynamic.scss", "./styles/tweet.scss", "./styles/toast.scss",
+//   "./styles/ai.scss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Design tokens ─────────────────────────────────────── */
+:root {
+  --radius:      8px;
+  --radius-sm:   6px;
+  --radius-xs:   4px;
+  --radius-pill: 9999px;
+}
+
+/* ── Base form element rounding ────────────────────────── */
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+textarea,
+select {
+  border-radius: var(--radius-sm);
+}
+
+button {
+  border-radius: var(--radius-sm);
+}
+
+body {
+  font-family: 'Barlow', sans-serif;
+  font-weight: 400;
+  color: rgba(white, 0.8);
+  background: #111009;
+  min-height: 100vh;
+}
+
+img {
+  max-width: 100%;
+}
+
+.flex-row-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-col {
+  display: flex;
+}
+
+.flex-col-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ── Custom scrollbar ──────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 99px;
+  transition: background 0.2s;
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+*:hover::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+*:hover::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+
+  &:hover {
+    scrollbar-color: rgba(255, 255, 255, 0.12) transparent;
+  }
+}
+
+/* ── Global button micro-interactions ──────────────────── */
+button,
+a[role="button"] {
+  &:active:not(:disabled) {
+    transform: scale(0.97);
+    transition: transform 0.08s ease;
+  }
+}
+
+.font-BlackRange {
+  font-family: 'Black Range';
+}
+
+.wallet-item {
+  display: flex;
+  height: 64px;
+  padding: 16px;
+  gap: 12px;
+  align-items: center;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  border-bottom: 1px solid transparent;
+  transition: all .3s;
+  position: relative;
+
+  &:hover {
+    background-color: rgba(white, 0.08);
+    border-color: red;
+
+    .wallet-arrow {
+      transform: translate(0, -50%);
+      opacity: 1;
+    }
+
+    .wallet-installed {
+      transform: translate(-24px, -50%);
+    }
+  }
+
+  .wallet-name {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    color: #FFFFFF;
+    flex: 1;
+    padding-right: 100px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+  }
+
+  .wallet-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .wallet-arrow {
+    font-size: 20px;
+    color: rgba(white, 0.6);
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translate(-100%, -50%);
+    opacity: 0;
+    transition: all .3s;
+  }
+
+  .wallet-installed {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translate(0, -50%);
+    padding-left: 11px;
+    color: rgba(white, 0.6);
+    font-size: 12px;
+    line-height: 120%;
+    font-weight: 500;
+    transition: all .3s;
+
+    &::before {
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      content: '';
+      width: 7px;
+      height: 7px;
+      background-color: #00FF6E;
+      border-radius: 50%;
+    }
+  }
+}
+
+.large-modal-container {
+  width: 654px;
+  padding: 20px 13px 0 1px;
+  background-image: url('/images/common/bg-large-top.png');
+  background-size: 100%;
+  background-repeat: no-repeat;
+  position: relative;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+  }
+
+  &::before {
+    top: 32px;
+    bottom: 20px;
+    background-image: url('/images/common/bg-large-center.png');
+    background-repeat: repeat-y;
+    background-size: 100%;
+  }
+
+  &::after {
+    bottom: 0px;
+    height: 20px;
+    background-image: url('/images/common/bg-large-bottom.png');
+    background-repeat: no-repeat;
+    background-size: 100%;
+  }
+}
+
+.hamh {
+  height: auto;
+  min-height: 100%;
+}
+
+@media screen and (max-height: 504px) {
+  .not-found {
+    align-items: unset;
+  }
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" role="img" aria-label="Sol Striker wordmark">
+  <rect width="960" height="260" rx="48" fill="#080807"/>
+  <g transform="translate(32 18) scale(.44)">
+    <circle cx="256" cy="256" r="214" fill="#07150F" stroke="#F5B431" stroke-width="28"/>
+    <circle cx="256" cy="256" r="112" fill="none" stroke="#EEE8D8" stroke-width="14" opacity=".9"/>
+    <path d="M256 74v364" stroke="#EEE8D8" stroke-width="14" opacity=".9"/>
+    <path d="M132 256c34-54 74-82 124-84M380 256c-34-54-74-82-124-84M132 256c34 54 74 82 124 84M380 256c-34 54-74 82-124 84" fill="none" stroke="#EEE8D8" stroke-width="12" opacity=".75"/>
+    <path d="M176 342l74-92-30-20 116-72-56 92 38 18-142 74z" fill="#FFE57A" stroke="#F5B431" stroke-width="10" stroke-linejoin="round"/>
+  </g>
+  <text x="300" y="114" fill="#F5B431" font-family="Arial Black, Impact, sans-serif" font-size="72" font-weight="900" letter-spacing="2">SOL</text>
+  <text x="300" y="190" fill="#EEE8D8" font-family="Arial Black, Impact, sans-serif" font-size="72" font-weight="900" letter-spacing="2">STRIKER</text>
+  <path d="M298 208h430" stroke="#269658" stroke-width="12" stroke-linecap="round"/>
+</svg>

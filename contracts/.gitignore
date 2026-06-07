@@ -1,0 +1,15 @@
+# Compiler files
+cache/
+out/
+
+# Ignores development broadcast logs (deploy run records — provenance only, noisy)
+/broadcast/
+
+# Docs
+docs/
+
+# Dotenv file
+.env
+
+# Vendored deps (reproducible via forge install / git clone)
+lib/
